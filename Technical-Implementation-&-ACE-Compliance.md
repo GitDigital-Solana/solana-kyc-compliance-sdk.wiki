@@ -1,4 +1,4 @@
- 📄 Wiki Page 3: Technical Implementation & ACE Compliance
+ # 📄 Wiki Page 3: Technical Implementation & ACE Compliance
 ### Agave 2.0 Optimization
 As of the 2026 upgrade, all GitDigital programs are optimized for **ACE (Asynchronous Compliance Enforcement)**.
 ### Performance Benchmarks
